@@ -6,10 +6,16 @@
         <title>One moment...</title>
     </head>
     <body>
+        If you are not being redirected then <a id="link">click here</a>.
         <script>
             // Redirect to main page for new link notification.
             const path = window.location.pathname + window.location.search;
-            window.location.href = `/?ref=${encodeURIComponent(path)}`;
+            const linkA = document.getElementById('link');
+
+            const redirect = `/?ref=${encodeURIComponent(path)}`;
+
+            linkA.href = redirect;
+            window.location.href = redirect;
         </script>
     </body>
 </html>
