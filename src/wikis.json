@@ -1,0 +1,18 @@
+{
+    "wikis": [
+        {
+            "name": "Vortex Wiki",
+            "description": "The official Vortex wiki, managed by Vortex staff and volunteers.",
+            "url": "https://main.playvortex.wiki",
+            "icon_url": "https://playvortex.wiki/assets/icon.webp",
+            "rss_url": "https://main.playvortex.wiki/w/api.php?hidebots=1&urlversion=1&days=30&limit=50&action=feedrecentchanges&feedformat=rss"
+        },
+        {
+            "name": "Vortex Fan Wiki",
+            "description": "The wiki for all things Vortex related (fan edition). Contains myths, clans, and more!",
+            "url": "https://fan.playvortex.wiki",
+            "icon_url": "https://playvortex.wiki/assets/fan-icon.webp",
+            "rss_url": "https://fan.playvortex.wiki/w/api.php?hidebots=1&urlversion=1&days=7&limit=50&action=feedrecentchanges&feedformat=rss"
+        }
+    ]
+}
