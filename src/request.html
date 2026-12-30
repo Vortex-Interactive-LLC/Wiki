@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Wiki Request</title>
+        <link rel="stylesheet" href="/styles/main.css" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap"
+            rel="stylesheet"
+        />
+    </head>
+    <body>
+        <div id="container">
+            <div id="title-container">
+                <img width="50px" height="50px" src="/assets/icon.webp" />
+                <h1>Wiki Request Form</h1>
+            </div>
+            <p class="center-text">
+                Fill out the form below to generate a wiki request message, which can then be submitted in the
+                <a target="_blank" href="https://discord.gg/vortexian">Vortex Discord Server</a> in the
+                <b>#wiki-requests</b> channel.
+                <br />
+                <span class="small-text">(The Wiki User role is required to access the channel.)</span>
+            </p>
+            <p class="center-text">
+                Before filling out the form, please read the
+                <a href="/request-requirements" target="_blank">Request Requirements</a> completely.
+            </p>
+            <form id="wiki-submission-form">
+                <div>
+                    <label for="wiki-name">Wiki Name (with exact capitalization)</label>
+                    <input type="text" id="wiki-name" name="wikiName" placeholder="Super Cool Wiki" required />
+                </div>
+                <div>
+                    <label for="wiki-url">Wiki URL</label>
+                    <input type="url" id="wiki-url" name="wikiUrl" placeholder="https://example.wiki" required />
+                </div>
+                <div>
+                    <label for="wiki-platform">Hosting Platform</label>
+                    <input
+                        type="text"
+                        id="wiki-platform"
+                        name="wikiPlatform"
+                        placeholder="Miraheze, Wiki.gg, Fandom, etc..."
+                        required
+                    />
+                </div>
+                <div>
+                    <label for="requested-subdomain">Requested Subdomain (Optional)</label>
+                    <div class="subdomain-group">
+                        <input
+                            type="text"
+                            id="requested-subdomain"
+                            name="requestedSubdomain"
+                            placeholder="supercoolwiki"
+                        />
+                        <span id="request-subdomain-domain">.playvortex.wiki</span>
+                    </div>
+                </div>
+                <div>
+                    <label for="wiki-overview">Wiki Overview</label>
+                    <textarea
+                        id="wiki-overview"
+                        name="wikiOverview"
+                        rows="4"
+                        placeholder="Describe your wiki in detail."
+                        required
+                    ></textarea>
+                </div>
+                <div>
+                    <label for="meets-guidelines">
+                        <input type="checkbox" id="meets-guidelines" name="meetsGuidelines" required />
+                        I confirm my request follows the
+                        <a href="/request-requirements" target="_blank">Request Requirements</a>.
+                    </label>
+                </div>
+
+                <button type="submit">Copy Form</button>
+            </form>
+        </div>
+        <script src="/js/form.js"></script>
+    </body>
+</html>
